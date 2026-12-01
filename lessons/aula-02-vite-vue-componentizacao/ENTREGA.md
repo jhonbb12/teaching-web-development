@@ -17,3 +17,17 @@
 - [x] Árvore de componentes explicável.
 - [x] Build concluído com sucesso.
 - [x] Commit local registrado.
+
+## Evidência da rota utilizada
+
+### Rota npm + Vite
+
+- [x] Reconstrução iniciada a partir de `docs/App-monolitico.vue`.
+- [x] HMR observado durante a alteração de um componente.
+- [x] `npm run build` concluído sem erros.
+
+### Rota Python
+
+Não utilizada nesta entrega. Portanto, os critérios de build servido a partir de
+`dist/` e de validação posterior por uma máquina com npm não se aplicam a esta
+dupla.
